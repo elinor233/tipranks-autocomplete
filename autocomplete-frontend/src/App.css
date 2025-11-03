@@ -1,0 +1,83 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  padding: 0;
+}
+
+.autocomplete-container {
+  max-width: 600px;
+  margin: 60px auto;
+  text-align: center;
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.autocomplete-title {
+  color: #2c3e50;
+  font-size: 26px;
+  margin-bottom: 24px;
+}
+
+.autocomplete-input {
+  width: 80%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  text-align: center;
+  transition: border-color 0.3s;
+}
+
+.autocomplete-input:focus {
+  border-color: #3498db;
+}
+
+.autocomplete-results {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.autocomplete-group {
+  margin-bottom: 20px;
+}
+
+.autocomplete-group h3 {
+  color: #3498db;
+  margin-bottom: 6px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 4px;
+}
+
+.autocomplete-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s;
+}
+
+.autocomplete-item:hover {
+  background-color: #f0f8ff;
+}
+
+.autocomplete-item:last-child {
+  border-bottom: none;
+}
+
+.ticker {
+  color: #555;
+  font-size: 14px;
+}
+
+b {
+  color: #2c3e50;
+}
+
+.autocomplete-subtitle {
+  color: #666;
+  font-size: 15px;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
